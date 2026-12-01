@@ -57,24 +57,24 @@ layout: default
 
     <div class="row g-5 mb-5 section-row">
       <div class="col-md-2 section-heading-col">
-        <h4 class="section-title">Work Experience</h4>
-      </div>
-      <div class="col-md-10 section-content-col">
-        {% for section in site.data.about.experience %}
-          <p class="fw-bold" style="margin:0 0 5px 10px;">{{ section.title }}</p>
-          <p style="margin:0 0 10px 10px;">{{ section.description }}</p>
-        {% endfor %}
-      </div>
-    </div>
-
-    <div class="row g-5 mb-5 section-row">
-      <div class="col-md-2 section-heading-col">
         <h4 class="section-title">Core Skills</h4>
       </div>
       <div class="col-md-10 section-content-col">
         {% for section in site.data.about.skills %}
           <p class="fw-bold" style="margin:0 0 5px 10px;">{{ section.title }}:</p>
           <p style="margin:0 0 10px 10px;">• {{ section.description }}</p>
+        {% endfor %}
+      </div>
+    </div>
+
+    <div class="row g-5 mb-5 section-row">
+      <div class="col-md-2 section-heading-col">
+        <h4 class="section-title">Work Experience</h4>
+      </div>
+      <div class="col-md-10 section-content-col">
+        {% for section in site.data.about.experience %}
+          <p class="fw-bold" style="margin:0 0 5px 10px;">{{ section.title }}</p>
+          <p style="margin:0 0 10px 10px;">{{ section.description }}</p>
         {% endfor %}
       </div>
     </div>
