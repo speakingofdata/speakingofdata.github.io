@@ -1,6 +1,3 @@
-- title: 'Spoken languages'
-  description: 'English (native), Ukrainian (proficient), Russian (basic)'
-
 - title: 'Speech Processing'
   description: 'TTS/Speech Synthesis, ASR, Emotion, Bias, Praat, Corpus Development'
 
@@ -33,3 +30,6 @@
   
 - title: 'Additional topics'
   description: 'Natural language processing (NLP), time series analysis, regression models, supervised and unsupervised learning, ETL, knowledge graphs'
+
+- title: 'Spoken languages'
+  description: 'English (native), Ukrainian (proficient), Russian (basic)'
